@@ -1,0 +1,4483 @@
+{
+  "CDTracker": {
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "drawDamage": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "drawI": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "drawS": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "drawU": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showAlly": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showEnemy": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showSelf": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showText": {
+      "PermaShowValue": false,
+      "value": true
+    }
+  },
+  "Evolve": {
+    "AllowIgnoreLimit": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "Core": {
+      "IsOpen": {
+        "value": false
+      },
+      "TicksPerSecond": {
+        "PermaShowValue": false,
+        "value": 30
+      }
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "KillEffect": {
+      "PermaShowValue": false,
+      "value": 1
+    },
+    "Language": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "MenuSettings": {
+      "ConsoleHkey": {
+        "IsToggle": true,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 0,
+        "value": false
+      },
+      "CustomColor": {
+        "BackgroundColorV5": {
+          "PermaShowValue": false,
+          "color": 1862270976,
+          "value": false
+        },
+        "IsOpen": {
+          "value": false
+        },
+        "LogoColorV5A": {
+          "PermaShowValue": false,
+          "color": 4294967295,
+          "value": false
+        },
+        "LogoColorV5B": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "ScrollbarBgColorV5": {
+          "PermaShowValue": false,
+          "color": 2265253125,
+          "value": false
+        },
+        "ScrollbarGrabActiveColorV5": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "ScrollbarGrabColorV5": {
+          "PermaShowValue": false,
+          "color": 3622192731,
+          "value": false
+        },
+        "ScrollbarGrabHoveredColorV5": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "TitleColorAV5": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "TitleColorCV5": {
+          "PermaShowValue": false,
+          "color": 4294967295,
+          "value": false
+        },
+        "TitleColorV5": {
+          "PermaShowValue": false,
+          "color": 4294967295,
+          "value": false
+        },
+        "TooltipIconColorV5": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "TreeComponentColorV5": {
+          "PermaShowValue": false,
+          "color": 3188921107,
+          "value": false
+        },
+        "TreeFocusColorV5": {
+          "PermaShowValue": false,
+          "color": 3023188530,
+          "value": false
+        },
+        "WindowComponentMainActiveColorV5": {
+          "PermaShowValue": false,
+          "color": 4285756275,
+          "value": false
+        },
+        "WindowComponentMainColorV5": {
+          "PermaShowValue": false,
+          "color": 4293281371,
+          "value": false
+        },
+        "WindowComponentMainHoveredColorV5": {
+          "PermaShowValue": false,
+          "color": 4294967295,
+          "value": false
+        },
+        "WindowTextColorV5": {
+          "PermaShowValue": false,
+          "color": 4294967295,
+          "value": false
+        }
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "MenuKey": {
+        "IsToggle": true,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 16,
+        "value": false
+      },
+      "MenuStyle": {
+        "PermaShowValue": false,
+        "value": 0
+      },
+      "StreamingModeKey": {
+        "IsToggle": true,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 113,
+        "value": false
+      },
+      "menuSkin": {
+        "IsOpen": {
+          "value": false
+        }
+      }
+    },
+    "ObsBypass": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "PermaShowSettings": {
+      "BackgroundAlpha": {
+        "PermaShowValue": false,
+        "value": 255
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "PermaShowEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "developertool": {
+      "Display_component_internal_name": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "IsOpen": {
+        "value": false
+      }
+    },
+    "disableLua": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "fakeLatency": {
+      "PermaShowValue": false,
+      "value": -1
+    }
+  },
+  "GreatSharp": {
+    "MenuSettings": {
+      "BasePosition": {
+        "X": 2.0,
+        "Y": 93.0
+      },
+      "ChatRoomBasePosition": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PermaShowBasePosition": {
+        "X": 100.0,
+        "Y": 775.0
+      },
+      "changelog": {
+        "version": "1.6"
+      }
+    }
+  },
+  "HUDTracker": {
+    "IsOpen": {
+      "value": true
+    },
+    "MasterSwitch": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "SidebarScale": {
+      "PermaShowValue": false,
+      "value": 60
+    },
+    "XPosition": {
+      "PermaShowValue": false,
+      "value": 162
+    },
+    "YPosition": {
+      "PermaShowValue": false,
+      "value": 162
+    },
+    "absorptionScreenOrientation": {
+      "PermaShowValue": false,
+      "value": 1
+    },
+    "displayMode": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "enableTotal": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "gankAlert": {
+      "AlertRange": {
+        "PermaShowValue": false,
+        "value": 3500
+      },
+      "Enabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "GankAlertColor": {
+        "PermaShowValue": false,
+        "color": 4294901760,
+        "value": false
+      },
+      "GankAlertHealthBar": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "GankAlertHealthBarColor": {
+        "PermaShowValue": false,
+        "color": 4294967295,
+        "value": false
+      },
+      "GankAlertHealthBarType": {
+        "PermaShowValue": false,
+        "value": 2
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "gankAlertScale": {
+        "PermaShowValue": false,
+        "value": 125
+      },
+      "glowInvisible": {
+        "PermaShowValue": false,
+        "color": 4294967295,
+        "value": true
+      }
+    },
+    "minimapHacker": {
+      "DrawMissingCircle2": {
+        "PermaShowValue": false,
+        "color": 4294967295,
+        "value": true
+      },
+      "Enabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "IsOpen": {
+        "value": false
+      }
+    },
+    "sendChat": {
+      "PermaShowValue": false,
+      "value": false
+    }
+  },
+  "JungleTracker": {
+    "DrawAttackCircleInMinimap": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "DrawAttackCircleInWorld": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "DrawTimerMinimap": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "DrawTimerWorld": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "LocalPingEpicMonster": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showNotify": {
+      "PermaShowValue": false,
+      "value": true
+    }
+  },
+  "LuaList": {
+    "AntiAFK": {
+      "load": false
+    },
+    "SpellData": {
+      "load": false
+    },
+    "example-TwistedFate": {
+      "load": false
+    }
+  },
+  "MagneticWards": {
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "safeWard": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "spotColor": {
+      "PermaShowValue": false,
+      "color": 4294967295,
+      "value": true
+    }
+  },
+  "ObjectTracker": {
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "MarkClone": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "ShowSightRange": {
+      "IsToggle": false,
+      "MouseWheelBind": false,
+      "PermaShowValue": false,
+      "key": 20,
+      "value": false
+    }
+  },
+  "Orbwalker": {
+    "AttackMonster": {
+      "PermaShowValue": false,
+      "value": 2
+    },
+    "AttackPet": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "AttackPlant": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "AttackWardC": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "AttackWardV": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "Configuration": {
+      "DisableLaneclearWait2": {
+        "IsToggle": true,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 0,
+        "value": false
+      },
+      "ExtraWindUpTime": {
+        "PermaShowValue": false,
+        "value": 54
+      },
+      "HoldRadius": {
+        "PermaShowValue": false,
+        "value": 50
+      },
+      "IsOpen": {
+        "value": true
+      },
+      "LaneClearHeroes": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "LaneclearSpeedMod3": {
+        "PermaShowValue": false,
+        "value": 0
+      },
+      "MovementDelay": {
+        "PermaShowValue": false,
+        "value": 50
+      },
+      "Support ModeAhri": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "bDisableAttack": {
+        "PermaShowValue": true,
+        "value": false
+      }
+    },
+    "Drawings": {
+      "AARangeColor": {
+        "PermaShowValue": false,
+        "color": 4287688336,
+        "value": true
+      },
+      "AzirSoldierAttackRange": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "DrawCurrentTargetHero": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "EnemyAttackRange": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "HoldRadius": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "LasthittableMinions": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "Style": {
+        "PermaShowValue": false,
+        "value": 2
+      }
+    },
+    "Farming": {
+      "ExtraFarmDelay3": {
+        "PermaShowValue": false,
+        "value": 20
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "LastHitPriority": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "PushPriority": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "Hotkeys": {
+      "Combo": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 32,
+        "value": false
+      },
+      "Flee": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 90,
+        "value": false
+      },
+      "Harass": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 67,
+        "value": false
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "LaneClear": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 86,
+        "value": false
+      },
+      "LastHit": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 88,
+        "value": false
+      }
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "Melee": {
+      "IsOpen": {
+        "value": false
+      },
+      "StickToTarget": {
+        "PermaShowValue": false,
+        "value": false
+      }
+    },
+    "MonsterPriority": {
+      "PermaShowValue": false,
+      "value": 0
+    }
+  },
+  "TargetSelectorAhri": {
+    "Advanced": {
+      "AttackOnlySelectedTarget": {
+        "PermaShowValue": false,
+        "value": false
+      },
+      "AttackSelectedTarget": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "IsOpen": {
+        "value": false
+      }
+    },
+    "Drawings": {
+      "IsOpen": {
+        "value": false
+      },
+      "SelectedTarget": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "Mode": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "Priorities": {
+      "Info": {
+        "PermaShowValue": false
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "PracticeTool_TargetDummy": {
+        "PermaShowValue": false,
+        "value": 1
+      },
+      "Reset": {
+        "PermaShowValue": false,
+        "value": false
+      }
+    }
+  },
+  "TeleportTracker": {
+    "BackGroundColor": {
+      "PermaShowValue": false,
+      "color": 4286611584,
+      "value": false
+    },
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "Height": {
+      "PermaShowValue": false,
+      "value": 39
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "OnlyInvisible": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "PosX": {
+      "PermaShowValue": false,
+      "value": 858
+    },
+    "PosY": {
+      "PermaShowValue": false,
+      "value": 806
+    },
+    "ProgerssBarColor": {
+      "PermaShowValue": false,
+      "color": 4283758527,
+      "value": false
+    },
+    "Width": {
+      "PermaShowValue": false,
+      "value": 650
+    },
+    "showAlly": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "showNotify": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "showText": {
+      "PermaShowValue": false,
+      "value": true
+    }
+  },
+  "TurretRangeV4": {
+    "DangerColor": {
+      "PermaShowValue": false,
+      "color": 4294901760,
+      "value": false
+    },
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "NormalColor": {
+      "PermaShowValue": false,
+      "color": 4293187100,
+      "value": false
+    },
+    "SafeColor": {
+      "PermaShowValue": false,
+      "color": 4281967347,
+      "value": false
+    },
+    "ShowAlly": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "ShowFountain": {
+      "PermaShowValue": false,
+      "value": true
+    },
+    "turretStyle": {
+      "PermaShowValue": false,
+      "value": 1
+    }
+  },
+  "VirtualClick": {
+    "ClearChat": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "ClickDelay": {
+      "PermaShowValue": false,
+      "value": 75
+    },
+    "ClickDelayType": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "HideName": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "RedClickPosition": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "RedClickType": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "ShowAACircle": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "Smooth": {
+      "PermaShowValue": false,
+      "value": 1
+    },
+    "UseOldCursorIcon": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "VirtualizeCursor": {
+      "PermaShowValue": false,
+      "value": false
+    }
+  },
+  "activator": {
+    "IsOpen": {
+      "value": true
+    },
+    "autoLantern": {
+      "IsOpen": {
+        "value": false
+      },
+      "enabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "hotkey": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 65,
+        "value": false
+      },
+      "hotkey2": {
+        "IsToggle": false,
+        "MouseWheelBind": false,
+        "PermaShowValue": false,
+        "key": 65,
+        "value": false
+      },
+      "minHPPercent": {
+        "PermaShowValue": false,
+        "value": 40
+      }
+    },
+    "defensive": {
+      "Cleansers": {
+        "CSSdelay": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "IsOpen": {
+          "value": false
+        },
+        "MikaelsAlly": {
+          "Ahri": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "IsOpen": {
+            "value": false
+          }
+        },
+        "buffType": {
+          "Asleep": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Berserk": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Blind": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Charm": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Fear": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "IsOpen": {
+            "value": false
+          },
+          "MordekaiserR": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "NasusW": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Polymorph": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Snare": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Stun": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Suppression": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "Taunt": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "YasuoR": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "summonerDot": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "summonerExhaust": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "cleanHP": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "enabledCombo": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "Zhonya": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "potionsCombo": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "pots": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "potsMinionCheck": {
+        "PermaShowValue": false,
+        "value": false
+      }
+    },
+    "offensive": {
+      "AutoWard": {
+        "IsOpen": {
+          "value": false
+        },
+        "comboOnly": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "useBlueWard": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "CastAssist": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "Everfrost": {
+        "IsOpen": {
+          "value": false
+        },
+        "always": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "antigap": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "cced": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "Hydra": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "useWhenUpunder": {
+          "PermaShowValue": false,
+          "value": 40
+        }
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "Randuins": {
+        "IsOpen": {
+          "value": false
+        },
+        "OnlyCombo": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "Stridebreaker": {
+        "IsOpen": {
+          "value": false
+        },
+        "OnlyCombo": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      }
+    },
+    "summonerSpells": {
+      "IsOpen": {
+        "value": false
+      },
+      "summonerBarrier": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "summonerBoost": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "summonerDot": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "summonerExhaust": {
+        "Exhaust1": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "Exhaust2": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "Exhaust3": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "Exhaust4": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "ExhaustWhiteList": {
+          "IsOpen": {
+            "value": false
+          },
+          "PracticeTool_TargetDummy": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "summonerHeal": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "healAlly": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "summonerSmite": {
+        "IsOpen": {
+          "value": false
+        },
+        "enabled": {
+          "IsToggle": true,
+          "MouseWheelBind": false,
+          "PermaShowValue": true,
+          "key": 78,
+          "value": true
+        },
+        "smiteHero": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "smiteLevel": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "smitePririty": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "smiteType": {
+          "PermaShowValue": false,
+          "value": 1
+        },
+        "smiteTypeCombat": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      }
+    }
+  },
+  "evade": {
+    "IsOpen": {
+      "value": true
+    },
+    "evadingMethods2": {
+      "AhriEvadingMethods": {
+        "AhriAhriRDashFirst": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 45
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 4
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "AhriAhriRDashSecondary": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 45
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "IsOpen": {
+          "value": false
+        }
+      },
+      "AhriMovement": {
+        "IsOpen": {
+          "value": false
+        },
+        "isEnabled": {
+          "PermaShowValue": false,
+          "value": true
+        }
+      },
+      "AhriTurnAround": {
+        "IsOpen": {
+          "value": false
+        },
+        "isEnabled": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "turnAroundInfo": {
+          "PermaShowValue": false
+        }
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "MiscEvadingMethodsMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "Misc3152ActiveDash": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 4
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "Misc3190Active": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 3
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          }
+        },
+        "Misc6671Cast": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 15
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 3
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "Misc6693Active": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 4
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "MiscSummonerFlash": {
+          "IsOpen": {
+            "value": false
+          },
+          "assistAngleLimit": {
+            "PermaShowValue": false,
+            "value": 15
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 4
+          },
+          "fallbackAction": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "manualUsageTitle": {
+            "PermaShowValue": false
+          }
+        },
+        "Misczhonyashourglass": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 4
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isPreferable": {
+            "PermaShowValue": false,
+            "value": false
+          }
+        },
+        "isShowingAllItems": {
+          "PermaShowValue": false,
+          "value": false
+        }
+      }
+    },
+    "otherSpells": {
+      "IsOpen": {
+        "value": false
+      },
+      "channeledSpellsControl": {
+        "PermaShowValue": false,
+        "value": 1
+      },
+      "channeledSpellsDangerLevel": {
+        "PermaShowValue": false,
+        "value": 3
+      },
+      "channeledSpellsDodgeHardCC": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "channeledSpellsTitle": {
+        "PermaShowValue": false
+      }
+    },
+    "spells3": {
+      "AhriSpellMenu": {
+        "AhriCharm": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 3
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "AhriOrbOfDeception": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "AhriOrbofDeceptionReturn": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "IsOpen": {
+          "value": false
+        }
+      },
+      "IsOpen": {
+        "value": false
+      },
+      "MiscSpellMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "Misc3152Active": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "Misc6656Cast": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "Misc6656CastRoot": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 3
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "MiscArcaneComet": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "MiscSummonerSnowball": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevel": {
+            "PermaShowValue": false,
+            "value": 3
+          },
+          "isDrawingEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "isFoWEnabled": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        }
+      }
+    }
+  },
+  "evadeGeneralMenu": {
+    "IsOpen": {
+      "value": true
+    },
+    "advancedSettingsMenu": {
+      "IsOpen": {
+        "value": false
+      },
+      "evadeBufferTime4": {
+        "PermaShowValue": false,
+        "value": 0
+      },
+      "isUsingServerPosition4": {
+        "PermaShowValue": false,
+        "value": false
+      }
+    },
+    "generalSettingsMenu": {
+      "IsOpen": {
+        "value": false
+      },
+      "ignoreSpellsControl": {
+        "PermaShowValue": false,
+        "value": 1
+      },
+      "isAllowedToInterruptAA": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "isEnabled": {
+        "IsToggle": true,
+        "MouseWheelBind": false,
+        "PermaShowValue": true,
+        "key": 75,
+        "value": true
+      },
+      "isFoWEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "visuals": {
+      "IsOpen": {
+        "value": false
+      },
+      "inactiveSpellAreaColor": {
+        "PermaShowValue": false,
+        "color": 4294598144,
+        "value": false
+      },
+      "isEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "spellAreaColor": {
+        "PermaShowValue": false,
+        "color": 4291231744,
+        "value": false
+      },
+      "spellAreaCornerSmoothness": {
+        "PermaShowValue": false,
+        "value": 25
+      },
+      "spellAreaLineWidth": {
+        "PermaShowValue": false,
+        "value": 1
+      }
+    }
+  },
+  "evadeModeMenu": {
+    "IsOpen": {
+      "value": true
+    },
+    "comboModeSettings6": {
+      "IsOpen": {
+        "value": false
+      },
+      "dynamicDangerLevelMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "damageDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 1
+          }
+        },
+        "dynamicDangerLevelMenuDesc": {
+          "PermaShowValue": false
+        },
+        "lethalDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 2
+          }
+        }
+      },
+      "evadingRuleid0": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": false
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid1": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 4
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid2": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 1
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 30
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid3": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 20
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid4": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 15
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid5": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 15
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid6": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 35
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 2
+        }
+      },
+      "evadingRuleid7": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 35
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 2
+        }
+      },
+      "evadingRuleid8": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid9": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRulesTitle": {
+        "PermaShowValue": false
+      },
+      "humanizerMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "evadeDelay": {
+          "IsOpen": {
+            "value": false
+          },
+          "evadeDelayMenuDesc": {
+            "PermaShowValue": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "isStartDelayFromFirstSpell": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 0
+          }
+        },
+        "humanizerMenuDesc": {
+          "PermaShowValue": false
+        },
+        "isFastEvadeModeEnabled2": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "maxEvadeAngleLimit": {
+          "IsOpen": {
+            "value": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "maxEvadeAngleMenuDesc": {
+            "PermaShowValue": false
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 360
+          }
+        }
+      },
+      "isEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "isPathfindingEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "fleeModeSettings6": {
+      "IsOpen": {
+        "value": false
+      },
+      "dynamicDangerLevelMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "damageDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 1
+          }
+        },
+        "dynamicDangerLevelMenuDesc": {
+          "PermaShowValue": false
+        },
+        "lethalDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 2
+          }
+        }
+      },
+      "evadingRuleid0": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid1": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 4
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid2": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 1
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 40
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid3": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 60
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid4": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 80
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid5": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 50
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 2
+        }
+      },
+      "evadingRuleid6": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 70
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 2
+        }
+      },
+      "evadingRuleid7": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid8": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid9": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRulesTitle": {
+        "PermaShowValue": false
+      },
+      "humanizerMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "evadeDelay": {
+          "IsOpen": {
+            "value": false
+          },
+          "evadeDelayMenuDesc": {
+            "PermaShowValue": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "isStartDelayFromFirstSpell": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 0
+          }
+        },
+        "humanizerMenuDesc": {
+          "PermaShowValue": false
+        },
+        "isFastEvadeModeEnabled2": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "maxEvadeAngleLimit": {
+          "IsOpen": {
+            "value": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 180
+          },
+          "maxEvadeAngleMenuDesc": {
+            "PermaShowValue": false
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 195
+          }
+        }
+      },
+      "isEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "isPathfindingEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "normalModeSettings6": {
+      "IsOpen": {
+        "value": false
+      },
+      "dynamicDangerLevelMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "damageDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 1
+          }
+        },
+        "dynamicDangerLevelMenuDesc": {
+          "PermaShowValue": false
+        },
+        "lethalDangerLevel": {
+          "IsOpen": {
+            "value": false
+          },
+          "dangerLevelInAdvantageousFight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInDisadvantageousFight": {
+            "PermaShowValue": false,
+            "value": 1
+          },
+          "dangerLevelInDuel": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelInEqualTeamfight": {
+            "PermaShowValue": false,
+            "value": 2
+          },
+          "dangerLevelOutOfCombat": {
+            "PermaShowValue": false,
+            "value": 2
+          }
+        }
+      },
+      "evadingRuleid0": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": false
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": false
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid1": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 4
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid2": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 1
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 15
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid3": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 15
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid4": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 3
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 1
+        }
+      },
+      "evadingRuleid5": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 2
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 2
+        }
+      },
+      "evadingRuleid6": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid7": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid8": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRuleid9": {
+        "IsOpen": {
+          "value": false
+        },
+        "ccTypes": {
+          "IsOpen": {
+            "value": false
+          },
+          "descTitle": {
+            "PermaShowValue": false
+          },
+          "nearSight": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noAttack": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noCast": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noEffect": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMobility": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "noMovement": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "opener": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowAttacks": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "slowMovement": {
+            "PermaShowValue": false,
+            "value": true
+          }
+        },
+        "dangerLevel": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "enemyHealth": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "isActive": {
+          "PermaShowValue": false,
+          "value": false
+        },
+        "otherRulesTitle": {
+          "PermaShowValue": false
+        },
+        "playerHealth": {
+          "PermaShowValue": false,
+          "value": 100
+        },
+        "spellRulesTitle": {
+          "PermaShowValue": false
+        },
+        "spellType": {
+          "PermaShowValue": false,
+          "value": 0
+        },
+        "turretRule": {
+          "PermaShowValue": false,
+          "value": 0
+        }
+      },
+      "evadingRulesTitle": {
+        "PermaShowValue": false
+      },
+      "humanizerMenu": {
+        "IsOpen": {
+          "value": false
+        },
+        "evadeDelay": {
+          "IsOpen": {
+            "value": false
+          },
+          "evadeDelayMenuDesc": {
+            "PermaShowValue": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "isStartDelayFromFirstSpell": {
+            "PermaShowValue": false,
+            "value": true
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 0
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 0
+          }
+        },
+        "humanizerMenuDesc": {
+          "PermaShowValue": false
+        },
+        "isFastEvadeModeEnabled2": {
+          "PermaShowValue": false,
+          "value": true
+        },
+        "maxEvadeAngleLimit": {
+          "IsOpen": {
+            "value": false
+          },
+          "extreme": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "high": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "low": {
+            "PermaShowValue": false,
+            "value": 360
+          },
+          "maxEvadeAngleMenuDesc": {
+            "PermaShowValue": false
+          },
+          "medium": {
+            "PermaShowValue": false,
+            "value": 360
+          }
+        }
+      },
+      "isEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      },
+      "isPathfindingEnabled": {
+        "PermaShowValue": false,
+        "value": true
+      }
+    },
+    "presets": {
+      "IsOpen": {
+        "value": false
+      }
+    }
+  },
+  "harassToggle": {
+    "IsToggle": true,
+    "MouseWheelBind": false,
+    "PermaShowValue": true,
+    "key": 4,
+    "value": true
+  },
+  "skinChanger": {
+    "AhriskinList": {
+      "PermaShowValue": false,
+      "value": 0
+    },
+    "Enabled": {
+      "PermaShowValue": false,
+      "value": false
+    },
+    "IsOpen": {
+      "value": true
+    },
+    "LocalPlayerSkinSettings:": {
+      "PermaShowValue": false
+    },
+    "SwitchDown": {
+      "IsToggle": true,
+      "MouseWheelBind": false,
+      "PermaShowValue": false,
+      "key": 40,
+      "value": false
+    },
+    "SwitchUp": {
+      "IsToggle": true,
+      "MouseWheelBind": false,
+      "PermaShowValue": false,
+      "key": 38,
+      "value": false
+    },
+    "WardSkinList": {
+      "PermaShowValue": false,
+      "value": 0
+    }
+  },
+  "spellFarm": {
+    "IsToggle": true,
+    "MouseWheelBind": true,
+    "PermaShowValue": true,
+    "key": 0,
+    "value": false
+  }
+}
